@@ -14,6 +14,15 @@ categories:
   - 渗透实验
 ---
 
+<style>
+/* 复现表里有很长的 payload 和文件路径，默认会顶出正文容器被裁掉。
+   处理办法：第一列（用例号）不换行，其余单元格允许在任意字符处折行。
+   这样表格始终收在正文宽度内，既不裁切也不需要横向滚动。 */
+.article-entry table{max-width:100%}
+.article-entry th:first-child,.article-entry td:first-child{white-space:nowrap}
+.article-entry th:not(:first-child),.article-entry td:not(:first-child){overflow-wrap:anywhere}
+</style>
+
 > 一句话结论：**这 15 类漏洞，本质上是同一类错误的 15 种穿法——把「用户能控制的字符串」当成了「代码/路径/命令/身份」。**
 >
 > 本文不做 payload 大全，只做一件事：**每个用例都能指到具体那一行 PHP，说清它为什么错，然后给出能落地的修复代码。**
