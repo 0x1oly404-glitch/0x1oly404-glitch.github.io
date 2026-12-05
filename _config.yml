@@ -1,4 +1,4 @@
-# Hexo Configuration
+﻿# Hexo Configuration
 ## Docs: https://hexo.io/docs/configuration.html
 ## Source: https://github.com/hexojs/hexo/
 
@@ -97,6 +97,10 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: landscape
+
+# UI skin (scripts/ui-theme.js) — styles layered over the unmodified theme.
+# paper | terminal | blueprint | index ; leave empty for the stock look.
+ui_theme: brutal
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
